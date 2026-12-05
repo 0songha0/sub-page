@@ -22,10 +22,15 @@
 ### 4. 제3자 제공
 접근성 서비스로 확인한 정보와 블락 목록은 제3자에게 제공하지 않습니다.
 
-### 5. 정보 삭제
+### 5. 광고
+앱은 첫 화면 하단에 Google AdMob 배너 광고를 표시합니다. 이 과정에서 Google은 광고 ID, 기기 정보, IP 주소, 광고 조회·클릭 기록 등 광고 제공에 필요한 정보를 수집·처리할 수 있습니다. 자세한 내용은 [Google 개인정보처리방침](https://policies.google.com/privacy)을 참고하세요. 기기 설정 > Google > 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다.
+
+접근성 서비스로 확인한 정보와 블락 목록은 광고에 사용되지 않으며 Google에 제공되지 않습니다.
+
+### 6. 정보 삭제
 앱을 삭제하면 기기에 저장된 모든 정보가 함께 삭제됩니다.
 
-### 6. 문의
+### 7. 문의
 0songha0@naver.com
 
 ---
@@ -48,8 +53,13 @@ App Block ("the app") has no account sign-up. The developer does not collect you
 ### 4. Sharing with third parties
 Information obtained through the Accessibility Service and your block list are not shared with third parties.
 
-### 5. Deletion
+### 5. Advertising
+The app shows a Google AdMob banner ad at the bottom of its home screen. To serve ads, Google may collect and process information such as the advertising ID, device information, IP address, and ad views and taps. See [Google's Privacy Policy](https://policies.google.com/privacy). You can reset or delete your advertising ID in Settings > Google > Ads.
+
+Information obtained through the Accessibility Service and your block list are never used for advertising or shared with Google.
+
+### 6. Deletion
 Uninstalling the app deletes all data stored by the app on your device.
 
-### 6. Contact
+### 7. Contact
 0songha0@naver.com
