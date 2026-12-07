@@ -17,7 +17,7 @@
 - **목적**: 사용자가 블락 목록에 추가한 앱이 열렸을 때 이를 감지하여 차단 화면을 표시하기 위함입니다.
 - **접근하는 정보**: 화면에 새로 열린 앱의 패키지명만 확인합니다. 이 정보는 기기 안에서 블락 목록과 비교한 직후 폐기되며, 저장·기록·전송되지 않고 광고에 사용되지 않습니다.
 - **접근하지 않는 정보**: 화면에 표시된 내용, 사용자가 입력하는 내용(비밀번호 포함) 등은 읽지 않습니다. 다른 앱을 대신 조작하지 않습니다.
-- 접근성 서비스는 앱 내 안내를 확인하고 동의한 경우에만 동작하며, 앱 메뉴의 "동의 철회" 또는 기기 설정 > 접근성에서 언제든 중지할 수 있습니다.
+- 접근성 서비스는 앱 내 안내를 확인하고 동의한 경우에만 동작하며, 기기 설정 > 접근성에서 언제든 중지할 수 있습니다.
 
 ### 4. 제3자 제공
 접근성 서비스로 확인한 정보와 블락 목록은 제3자에게 제공하지 않습니다.
@@ -48,7 +48,7 @@ App Block ("the app") has no account sign-up. The developer does not collect you
 - **Purpose**: to detect when an app on your block list is opened and show a blocking screen instead.
 - **What is accessed**: only the package name of the app that has just come to the foreground. It is compared with your block list on the device and immediately discarded. It is never stored, logged, transmitted, or used for advertising.
 - **What is not accessed**: the app does not read screen content or anything you type (including passwords), and it does not perform actions on other apps.
-- The service works only after you agree to the in-app disclosure. You can stop it at any time with "Withdraw consent" in the app menu or in Settings > Accessibility.
+- The service works only after you agree to the in-app disclosure. You can stop it at any time in Settings > Accessibility.
 
 ### 4. Sharing with third parties
 Information obtained through the Accessibility Service and your block list are not shared with third parties.
